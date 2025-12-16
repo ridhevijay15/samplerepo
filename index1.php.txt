@@ -1,7 +1,7 @@
 <?php include "db.php"; ?>
 <?php
 
-$result = $conn->query("SELECT * FROM student");
+$resultt = $conn->query("SELECT * FROM student");
 
 while ($row = $result->fetch_assoc()) {
     echo "<tr>
